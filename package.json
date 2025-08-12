@@ -1,0 +1,13 @@
+{
+  "name": "minimum-viable-tokenizer",
+  "version": "1.0.0",
+  "description": "character-based tokenizer CLI tool in JavaScript",
+  "type": "module",
+  "bin": {
+    "mvt": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "license": "MIT"
+}
