@@ -12,38 +12,31 @@ The tokenizer supports special tokens such as `<PAD>`, `<UNK>`, `<BOS>`, and `<E
 
 ## Why Character-Based Tokenization?
 
-Character-level tokenization is chosen for its simplicity and accessibility, especially for those new to tokenization concepts. Here are some reasons for preferring character-based tokenization over word-based approaches:
+Character-level tokenization is chosen for its simplicity and accessibility, especially for beginners like me. Here are some reasons for preferring character-based tokenization over word based approach:
 
 - **Simplicity:** Character tokenization is straightforward to implement and understand. There is no need for complex logic to split words, handle punctuation, or manage edge cases.
 - **Smaller Vocabulary:** The number of unique characters in most texts is much smaller than the number of unique words, making the vocabulary compact and manageable.
 - **Easier for Beginners:** The minimal setup and logic make it ideal for educational purposes and for those just starting to learn about tokenization.
-- **Language-Agnostic:** Character tokenization works on any language or script without requiring language-specific rules or resources. It avoids issues with word boundaries in languages like Chinese or Japanese.
 - **No Complex Parsing:** Unlike word-based tokenization, which may require handling contractions, punctuation, or tokenization exceptions, the character-based approach sidesteps these complexities entirely.
-
-This minimal tokenizer demonstrates the core concepts of tokenization without relying on external libraries or complex models.
 
 ## Why a CLI Tool?
 
-Using a command-line interface (CLI) tool provides several benefits:
-
-- **Fast to Build:** CLI tools require minimal setup and allow you to focus on core logic without UI overhead.
-- **No UI Complexity:** There's no need to design or maintain a graphical user interface, making the project lightweight and easy to maintain.
-- **Cross-Platform:** CLI tools work on any operating system with Node.js installed, ensuring wide compatibility.
-- **Easy to Test:** Command-line commands are easy to automate and test, making development and debugging straightforward.
-- **Beginner-Friendly:** The CLI approach keeps the project simple and accessible for beginners, who can interact with the tool using familiar terminal commands.
+Using a command-line interface (CLI) helped me build fast, easy to test, can work cross-platform, no UI overhead, and beginner friendly.
 
 ## Project Structure
 
 The project is organized as follows:
 
 ```
-MinimumViableTokenizer/
+MinimumViableTokenizer
 ├── cli.js             # Main CLI entry point
 ├── tokenizer.js       # Core tokenizer logic
 ├── encoder.js         # Encodes text into token IDs using the learned vocabulary
 ├── decoder.js         # Decodes token IDs back into text using the learned vocabulary
 ├── vocab.json         # Saved vocabulary (generated)
 ├── package.json       # Node.js project metadata
+├── .gitignore         # To ignore generated vocab file
+├── assets             # SS for Demo
 └──  Readme.md          # Project documentation
 
 ```
@@ -54,7 +47,8 @@ MinimumViableTokenizer/
 
 Below is a demonstration of how to use the Minimum Viable Tokenizer CLI tool:
 
-![Run CLI Tool Globally](https://via.placeholder.com/600x200?text=Demo+Coming+Soon)
+Run CLI Tool Globally:![Run CLI Tool Globally](https://github.com/idreamfyrei/Minimum-Viable-Tokenizer/blob/main/assets/CLI_Global.png?raw=true)
+Tokenizer: Adding token to Vocab, Encoding: Generating token against characters, Decoding: Generating charaters against tokens![Tokenizer: Adding token to Vocab, Encoding: Generating token against characters, Decoding: Generating characters against tokens](https://github.com/idreamfyrei/Minimum-Viable-Tokenizer/blob/main/assets/Tokenizer,%20Encoder,%20Decoder.png?raw=true)
 
 Or, see the example commands below:
 
